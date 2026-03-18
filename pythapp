@@ -1,0 +1,8 @@
+import pandas as pd
+
+# Read data from a CSV file (replace 'data.csv' with your file)
+data = pd.read_csv('data.csv')
+
+# Perform basic analysis
+mean = data['column_name'].mean() # Replace 'column_name'
+print(f"Mean: {mean}")
